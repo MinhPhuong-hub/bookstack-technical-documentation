@@ -49,11 +49,6 @@ organizations manage access to their information.
 - Docker
 - MkDocs
 
-## Project Status
-
-In development. Documentation and verification results
-will be published as they are completed.
-
 ## Disclaimer
 
 This is an independent portfolio project and is not
