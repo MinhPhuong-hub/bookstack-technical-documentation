@@ -1,4 +1,6 @@
 
+
+[Tiếng Việt](../vi/user-guide/edit-and-restore-page-revisions.md)
 # Edit and Restore Page Revisions
 
 BookStack stores page revisions so you can review
