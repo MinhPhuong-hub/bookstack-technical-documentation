@@ -44,7 +44,7 @@ BookStack functionality.
 | TV-001 | Create an empty shelf | The shelf exists without assigned books. | PASS |
 | TV-002 | Create a book from a shelf | The new book is associated with the shelf. | PASS |
 | TV-003 | Create an empty book | The book exists without chapters or pages. | PASS |
-| TV-004 | Create a page directly within a book | The interface provides this option; execution was not tested. | NOT TESTED |
+| TV-004 | Create a page directly within a book without a chapter | The book interface displays a "Create a new page" action. The creation procedure was not executed. | NOT TESTED |
 | TV-005 | Create a chapter | The chapter appears within the book and its navigation. | PASS |
 | TV-006 | Create a page within a chapter | The page appears within the chapter. | PASS |
 | TV-007 | Save page content | The saved content is displayed. | PASS |
