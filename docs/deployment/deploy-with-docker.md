@@ -1,4 +1,6 @@
 
+
+[Tiếng Việt](../vi/deployment/deploy-with-docker.md)
 # Deploy BookStack with Docker
 
 This guide shows you how to deploy a local BookStack
@@ -657,9 +659,18 @@ error encountered during testing.
 This revised validation procedure requires
 a separate execution check.
 
-Production deployment, HTTPS, comprehensive
-security testing, and backup and recovery
-have not been verified.
+Production deployment, HTTPS, and comprehensive
+security testing have not been verified.
+
+Backup and recovery were not tested as part of
+the original deployment procedure.
+
+A separate recovery exercise subsequently confirmed
+that application and database backups could be
+restored into an isolated recovery instance.
+
+See [Back Up and Restore BookStack](../administration/backup-and-restore.md)
+for the procedure, verification results, and limitations.
 
 See the [Deployment Verification Log](../../quality/deployment-verification-log.md)
 for the recorded test environment, results,
