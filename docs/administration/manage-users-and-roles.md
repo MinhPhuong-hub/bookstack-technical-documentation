@@ -383,7 +383,7 @@ of verified permissions.
 
 - [Deploy BookStack with Docker](../deployment/deploy-with-docker.md)
 - [Troubleshoot Common Issues](../troubleshooting/common-issues.md)
-- [Technical Verification Log](../../quality/verification-log.md)
+- [Technical Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/verification-log.md)
 
 ## 13. References
 

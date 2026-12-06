@@ -672,7 +672,7 @@ restored into an isolated recovery instance.
 See [Back Up and Restore BookStack](../administration/backup-and-restore.md)
 for the procedure, verification results, and limitations.
 
-See the [Deployment Verification Log](../../quality/deployment-verification-log.md)
+See the [Deployment Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/deployment-verification-log.md)
 for the recorded test environment, results,
 and troubleshooting evidence.
 

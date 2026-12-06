@@ -661,7 +661,7 @@ recovery validation.
 - [Deploy BookStack with Docker](../deployment/deploy-with-docker.md)
 - [Manage Users and Roles](manage-users-and-roles.md)
 - [Troubleshoot Common Issues](../troubleshooting/common-issues.md)
-- [Deployment Verification Log](../../quality/deployment-verification-log.md)
+- [Deployment Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/deployment-verification-log.md)
 
 ## 15. References
 

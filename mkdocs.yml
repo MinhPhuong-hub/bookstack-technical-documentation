@@ -1,0 +1,108 @@
+site_name: BookStack Technical Documentation
+site_description: Independent technical documentation portfolio by Dao Minh Phuong.
+site_author: Dao Minh Phuong
+site_url: https://minhphuong-hub.github.io/bookstack-technical-documentation/
+
+repo_name: MinhPhuong-hub/bookstack-technical-documentation
+repo_url: https://github.com/MinhPhuong-hub/bookstack-technical-documentation
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - en
+        - vi
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - def_list
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      permalink: true
+
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+
+nav:
+  - Home: index.md
+
+  - Getting Started:
+      - Getting Started with BookStack: getting-started/getting-started.md
+
+  - User Guide:
+      - Create and Organize Content: user-guide/create-and-organize-content.md
+      - Edit and Restore Page Revisions: user-guide/edit-and-restore-page-revisions.md
+      - Search Content: user-guide/search-content.md
+
+  - Administration:
+      - Manage Users and Roles: administration/manage-users-and-roles.md
+      - Department Access Permissions: administration/configure-department-access-permissions.md
+      - Backup and Recovery: administration/backup-and-restore.md
+
+  - Deployment:
+      - Deploy with Docker: deployment/deploy-with-docker.md
+
+  - Troubleshooting:
+      - Common Issues: troubleshooting/common-issues.md
+
+  - Release Notes:
+      - BookStack v26.09.3: release-notes/v26.09.3.md
+
+  - Vietnamese:
+      - Quan ly phien ban chinh sua: vi/user-guide/edit-and-restore-page-revisions.md
+      - Trien khai bang Docker: vi/deployment/deploy-with-docker.md
+      - Ghi chu phat hanh v26.09.3: vi/release-notes/v26.09.3.md
+
+  - Reference:
+      - Bilingual Glossary: reference/bilingual-glossary.md
+      - Documentation Style Guide: reference/style-guide.md
+
+copyright: Independent portfolio by Dao Minh Phuong. Not affiliated with BookStack.

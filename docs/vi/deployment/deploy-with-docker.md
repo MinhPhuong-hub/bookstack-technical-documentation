@@ -663,7 +663,7 @@ toàn diện chưa được xác minh.
 Sao lưu và phục hồi không được kiểm thử như
 một phần của quy trình triển khai ban đầu.
 
-Xem [Deployment Verification Log](../../../quality/deployment-verification-log.md)
+Xem [Deployment Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/deployment-verification-log.md)
 để tham khảo môi trường kiểm thử, kết quả và
 bằng chứng xử lý sự cố.
 

@@ -273,6 +273,6 @@ for the same concept without a documented reason.
 
 ## 10. Related Documentation
 
-- [Audience Analysis](../../research/audience-analysis.md)
-- [Documentation Plan](../../research/documentation-plan.md)
+- [Audience Analysis](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/research/audience-analysis.md)
+- [Documentation Plan](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/research/documentation-plan.md)
 - [BookStack Official Documentation](https://www.bookstackapp.com/docs/)

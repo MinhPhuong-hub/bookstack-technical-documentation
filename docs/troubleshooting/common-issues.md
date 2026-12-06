@@ -545,8 +545,8 @@ comprehensive BookStack troubleshooting guide.
 ## 8. Related Documentation
 
 - [Deploy BookStack with Docker](../deployment/deploy-with-docker.md)
-- [Deployment Verification Log](../../quality/deployment-verification-log.md)
-- [Technical Verification Log](../../quality/verification-log.md)
+- [Deployment Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/deployment-verification-log.md)
+- [Technical Verification Log](https://github.com/MinhPhuong-hub/bookstack-technical-documentation/blob/main/quality/verification-log.md)
 
 ## 9. References
 
